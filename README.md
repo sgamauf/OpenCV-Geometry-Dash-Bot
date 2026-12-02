@@ -1,6 +1,6 @@
 # OpenCV Geometry Dash Bot
 
-> 🚧 **Work in Progress — Implementation Phase**
+> 🚧 **On Hold — Implementation Phase**
 
 A Python project exploring computer vision and game automation using OpenCV.
 
